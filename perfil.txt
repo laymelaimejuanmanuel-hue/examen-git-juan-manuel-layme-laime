@@ -1,1 +1,3 @@
 nombre: juan amnuel layme laime 
+carrera  de estudios: desarrollo de sistemas de informacion
+periodo academico : segudo semestre
